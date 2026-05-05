@@ -20,4 +20,4 @@ def visualizer (path: Path, offset=""):
         if el.is_dir():
             visualizer(el, offset)
         else:
-            print(Fore.GREEN + offset + el.name[:25])
+            print(Fore.GREEN + offset + el.name)
